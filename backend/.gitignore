@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.log
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+.idea/
+.vscode/
+
+# FastAPI / Uvicorn
+*.sqlite3
+*.db
+instance/
+*.pid
+
+# Build / cache
+build/
+dist/
+.cache/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.*
